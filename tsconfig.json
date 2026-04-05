@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    // Environment & latest JS/DOM features
+    "lib": ["ESNext", "DOM"],
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleDetection": "force",
+    "jsx": "react-jsx",
+    "allowJs": true,
+
+    // Bundler mode (Bun friendly)
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true,
+
+    // Path alias (still works with bundlers like Bun)
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+
+    // Silence deprecation warnings for TS 6+
+    "ignoreDeprecations": "6.0",
+
+    // Strict mode & safety
+    "strict": true,
+    "skipLibCheck": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+
+    // Optional stricter checks
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noPropertyAccessFromIndexSignature": false
+  },
+
+  "exclude": ["dist", "node_modules"]
+}
